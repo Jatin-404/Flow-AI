@@ -1,0 +1,12 @@
+﻿:root {
+  color-scheme: light;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  --bg: #f4f2ee;
+  --panel: #ffffff;
+  --ink: #1b1b1f;
+  --muted: #5f626b;
+  --accent: #ff6b3d;
+  --accent-dark: #f15a2b;
+  --border: #e3e0db;
+  --shadow: 0 18px 40px rgba(23, 23, 23, 0.1);
+}

@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: flow-ai-backend
+Version: 0.1.0
+Summary: Flow-AI FastAPI backend
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.110.0
+Requires-Dist: uvicorn[standard]>=0.27.0
+Requires-Dist: pydantic>=2.6.0
+Requires-Dist: pydantic-settings>=2.2.1

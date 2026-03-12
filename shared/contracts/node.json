@@ -1,0 +1,8 @@
+﻿{
+  "id": "node-a",
+  "type": "input",
+  "label": "Trigger",
+  "data": {
+    "description": "Hardcoded input"
+  }
+}

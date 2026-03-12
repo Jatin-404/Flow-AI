@@ -1,0 +1,5 @@
+﻿{
+  "id": "edge-a-b",
+  "source": "node-a",
+  "target": "node-b"
+}

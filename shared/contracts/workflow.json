@@ -1,0 +1,27 @@
+﻿{
+  "nodes": [
+    {
+      "id": "node-a",
+      "type": "input",
+      "label": "Trigger",
+      "data": {
+        "description": "Hardcoded input"
+      }
+    },
+    {
+      "id": "node-b",
+      "type": "output",
+      "label": "Logger",
+      "data": {
+        "description": "Hardcoded output"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-a-b",
+      "source": "node-a",
+      "target": "node-b"
+    }
+  ]
+}
